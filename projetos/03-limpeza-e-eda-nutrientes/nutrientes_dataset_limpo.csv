@@ -1,0 +1,336 @@
+food,measure,grams,calories,protein,fat,sat_fat,fiber,carbs,category,medida_com_peso,peso_extraido_g,Raza_Proteina_Gordura
+Cows' Milk,1 qt.,976.0,512.5,32.0,40.0,36.0,0.0,48.0,Dairy Products,1 qt. (976g),976.0,0.8
+Milk Skim,1 qt.,984.0,360.0,36.0,8.0,0.0,0.0,52.0,Dairy Products,1 qt. (984g),984.0,4.5
+Buttermilk,1 cup,246.0,127.0,9.0,5.0,4.0,0.0,13.0,Dairy Products,1 cup (246g),246.0,1.8
+"Evaporated, Undiluted",1 cup,252.0,345.0,16.0,20.0,18.0,0.0,24.0,Dairy Products,1 cup (252g),252.0,0.8
+Fortified Milk,6 cups,1419.0,512.5,89.0,42.0,23.0,1.4,119.0,Dairy Products,6 cups (1419g),1419.0,2.119047619047619
+Powdered Milk,1 cup,103.0,512.5,27.0,28.0,24.0,0.0,39.0,Dairy Products,1 cup (103g),103.0,0.9642857142857143
+"Skim, Instant",1 1/3 cups,85.0,290.0,30.0,8.0,0.0,0.0,42.0,Dairy Products,1 1/3 cups (85g),85.0,3.75
+"Skim, Non-Instant",2/3 cup,85.0,290.0,30.0,8.0,0.0,1.0,42.0,Dairy Products,2/3 cup (85g),85.0,3.75
+Goats' Milk,1 cup,244.0,165.0,8.0,10.0,8.0,0.0,11.0,Dairy Products,1 cup (244g),244.0,0.8
+(1/2 Cup Ice Cream),2 cups,540.0,512.5,24.0,24.0,22.0,0.0,70.0,Dairy Products,2 cups (540g),540.0,1.0
+Cocoa,1 cup,252.0,235.0,8.0,11.0,10.0,0.0,26.0,Dairy Products,1 cup (252g),252.0,0.7272727272727273
+Skim. Milk,1 cup,250.0,128.0,18.0,4.0,3.0,1.0,13.0,Dairy Products,1 cup (250g),250.0,4.5
+(Cornstarch),1 cup,248.0,275.0,9.0,10.0,9.0,0.0,40.0,Dairy Products,1 cup (248g),248.0,0.9
+Custard,1 cup,248.0,285.0,13.0,14.0,11.0,0.0,28.0,Dairy Products,1 cup (248g),248.0,0.9285714285714286
+Ice Cream,1 cup,188.0,300.0,6.0,18.0,16.0,0.0,29.0,Dairy Products,1 cup (188g),188.0,0.3333333333333333
+Ice Milk,1 cup,190.0,275.0,9.0,10.0,9.0,0.0,32.0,Dairy Products,1 cup (190g),190.0,0.9
+Cream Or Half-And-Half,1/2 cup,120.0,170.0,4.0,15.0,13.0,0.0,5.0,Dairy Products,1/2 cup (120g),120.0,0.26666666666666666
+Or Whipping,1/2 cup,119.0,430.0,2.0,44.0,27.0,1.0,3.0,Dairy Products,1/2 cup (119g),119.0,0.045454545454545456
+Cheese,1 cup,225.0,240.0,30.0,11.0,10.0,0.0,6.0,Dairy Products,1 cup (225g),225.0,2.727272727272727
+Uncreamed,1 cup,225.0,195.0,38.0,8.0,0.0,0.0,6.0,Dairy Products,1 cup (225g),225.0,4.75
+Cheddar,1-in. cube,17.0,70.0,4.0,6.0,5.0,0.0,15.0,Dairy Products,1-in. cube (17g),17.0,0.6666666666666666
+"Cheddar, Grated Cup",1/2 cup,56.0,226.0,14.0,19.0,17.0,0.0,1.0,Dairy Products,1/2 cup (56g),56.0,0.7368421052631579
+Cream Cheese,1 oz.,28.0,105.0,2.0,11.0,10.0,0.0,1.0,Dairy Products,1 oz. (28g),28.0,0.18181818181818182
+Processed Cheese,1 oz.,28.0,105.0,7.0,9.0,8.0,0.0,15.0,Dairy Products,1 oz. (28g),28.0,0.7777777777777778
+Roquefort Type,1 oz.,28.0,105.0,6.0,9.0,8.0,0.0,15.0,Dairy Products,1 oz. (28g),28.0,0.6666666666666666
+Swiss,1 oz.,28.0,105.0,7.0,8.0,7.0,0.0,15.0,Dairy Products,1 oz. (28g),28.0,0.875
+Eggs Raw,2,100.0,150.0,12.0,12.0,10.0,0.0,15.0,Dairy Products,2 (100g),100.0,1.0
+Eggs Scrambled Or Fried,2,128.0,220.0,13.0,16.0,14.0,0.0,1.0,Dairy Products,2 (128g),128.0,0.8125
+Yolks,2,34.0,120.0,6.0,10.0,8.0,0.0,15.0,"Fats, Oils, Shortenings",2 (34g),34.0,0.6
+Butter,1T.,14.0,100.0,4.0,11.0,10.0,0.0,15.0,"Fats, Oils, Shortenings",1T. (14g),14.0,0.36363636363636365
+Butter,1/2 cup,112.0,113.0,114.0,115.0,116.0,117.0,118.0,"Fats, Oils, Shortenings",1/2 cup (112g),112.0,0.991304347826087
+Butter,1/4 lb.,112.0,113.0,114.0,115.0,116.0,117.0,118.0,"Fats, Oils, Shortenings",1/4 lb. (112g),112.0,0.991304347826087
+Hydrogenated Cooking Fat,1/2 cup,100.0,512.5,0.0,100.0,88.0,0.0,0.0,"Fats, Oils, Shortenings",1/2 cup (100g),100.0,0.0
+Lard,1/2 cup,110.0,512.5,0.0,110.0,92.0,0.0,0.0,"Fats, Oils, Shortenings",1/2 cup (110g),110.0,0.0
+Margarine,1/2 cup,112.0,512.5,4.0,91.0,76.0,0.0,15.0,"Fats, Oils, Shortenings",1/2 cup (112g),112.0,0.04395604395604396
+"Margarine, 2 Pat Or",1 T.,14.0,100.0,4.0,11.0,9.0,0.0,15.0,"Fats, Oils, Shortenings",1 T. (14g),14.0,0.36363636363636365
+Mayonnaise,1 T.,15.0,110.0,4.0,12.0,5.0,0.0,15.0,"Fats, Oils, Shortenings",1 T. (15g),15.0,0.3333333333333333
+Corn Oil,1 T.,14.0,125.0,0.0,14.0,5.0,0.0,0.0,"Fats, Oils, Shortenings",1 T. (14g),14.0,0.0
+Olive Oil,1T.,14.0,125.0,0.0,14.0,3.0,0.0,0.0,"Fats, Oils, Shortenings",1T. (14g),14.0,0.0
+Safflower Seed Oil,1 T.,14.0,125.0,0.0,14.0,3.0,0.0,0.0,"Fats, Oils, Shortenings",1 T. (14g),14.0,0.0
+French Dressing,1 T.,15.0,60.0,4.0,6.0,2.0,0.0,2.0,"Fats, Oils, Shortenings",1 T. (15g),15.0,0.6666666666666666
+Thousand Island Sauce,1 T.,15.0,75.0,4.0,8.0,3.0,0.0,1.0,"Fats, Oils, Shortenings",1 T. (15g),15.0,0.5
+Salt Pork,2 oz.,60.0,470.0,3.0,55.0,0.0,0.0,0.0,"Meat, Poultry",2 oz. (60g),60.0,0.05454545454545454
+Bacon,2 slices,16.0,95.0,4.0,8.0,7.0,0.0,1.0,"Meat, Poultry",2 slices (16g),16.0,0.5
+Beef,3 oz.,85.0,245.0,23.0,16.0,15.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,1.4375
+Hamburger,3 oz.,85.0,245.0,21.0,17.0,15.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,1.2352941176470589
+Ground Lean,3 oz.,85.0,185.0,24.0,10.0,9.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,2.4
+Roast Beef,3 oz.,85.0,390.0,16.0,36.0,35.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.4444444444444444
+Steak,3 oz.,85.0,330.0,20.0,27.0,25.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.7407407407407407
+"Steak, Lean, As Round",3 oz.,85.0,220.0,24.0,12.0,11.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,2.0
+Corned Beef,3 oz.,85.0,185.0,22.0,10.0,9.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,2.2
+Corned Beef Hash Canned,3 oz.,85.0,120.0,12.0,8.0,7.0,0.4,6.0,"Meat, Poultry",3 oz. (85g),85.0,1.5
+Corned Beef Hash Dried,2 oz.,56.0,115.0,19.0,4.0,4.0,0.0,0.0,"Meat, Poultry",2 oz. (56g),56.0,4.75
+Pot-Pie,1 pie,227.0,480.0,18.0,28.0,25.0,0.4,32.0,"Meat, Poultry",1 pie (227g),227.0,0.6428571428571429
+Corned Beef Hash Stew,1 cup,235.0,185.0,15.0,10.0,9.0,0.4,15.0,"Meat, Poultry",1 cup (235g),235.0,1.5
+Chicken,3 oz.,85.0,185.0,23.0,9.0,7.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,2.5555555555555554
+"Fried, Breast Or Leg And Thigh Chicken",3 oz.,85.0,245.0,25.0,15.0,11.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,1.6666666666666667
+Roasted Chicken,3 1/2 oz.,100.0,290.0,25.0,20.0,16.0,0.0,0.0,"Meat, Poultry",3 1/2 oz. (100g),100.0,1.25
+"Chicken Livers, Fried",3 med.,100.0,140.0,22.0,14.0,12.0,0.0,2.3,"Meat, Poultry",3 med. (100g),100.0,1.5714285714285714
+"Duck, Domestic",3 1/2 oz.,100.0,370.0,16.0,28.0,0.0,0.0,0.0,"Meat, Poultry",3 1/2 oz. (100g),100.0,0.5714285714285714
+"Lamb, Chop, Broiled",4 oz.,115.0,480.0,24.0,35.0,33.0,0.0,0.0,"Meat, Poultry",4 oz. (115g),115.0,0.6857142857142857
+Leg Roasted,3 oz.,86.0,314.0,20.0,14.0,14.0,0.0,0.0,"Meat, Poultry",3 oz. (86g),86.0,1.4285714285714286
+"Shoulder, Braised",3 oz.,85.0,285.0,18.0,23.0,21.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.782608695652174
+"Pork, Chop, 1 Thick",3 1/2 oz.,100.0,260.0,16.0,21.0,18.0,0.0,0.0,"Meat, Poultry",3 1/2 oz. (100g),100.0,0.7619047619047619
+Ham Pan-Broiled,3 oz.,85.0,290.0,16.0,22.0,19.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.7272727272727273
+"Ham, As",2 oz.,57.0,170.0,13.0,13.0,11.0,0.0,0.0,"Meat, Poultry",2 oz. (57g),57.0,1.0
+"Ham, Canned, Spiced",2 oz.,57.0,165.0,8.0,14.0,12.0,0.0,1.0,"Meat, Poultry",2 oz. (57g),57.0,0.5714285714285714
+Pork Roast,3 oz.,85.0,310.0,21.0,24.0,21.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.875
+Pork Sausage,3 1/2 oz.,100.0,475.0,18.0,44.0,40.0,0.0,0.0,"Meat, Poultry",3 1/2 oz. (100g),100.0,0.4090909090909091
+Turkey,3 1/2 oz.,100.0,265.0,27.0,15.0,0.0,0.0,0.0,"Meat, Poultry",3 1/2 oz. (100g),100.0,1.8
+Veal,3 oz.,85.0,185.0,23.0,9.0,8.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,2.5555555555555554
+Roast,3 oz.,85.0,305.0,13.0,14.0,13.0,0.0,0.0,"Meat, Poultry",3 oz. (85g),85.0,0.9285714285714286
+Clams,3 oz.,85.0,87.0,12.0,1.0,0.0,0.0,2.0,"Fish, Seafood",3 oz. (85g),85.0,12.0
+Cod,3 1/2 oz.,100.0,170.0,28.0,5.0,0.0,0.0,0.0,"Fish, Seafood",3 1/2 oz. (100g),100.0,5.6
+Crab Meat,3 oz.,85.0,90.0,14.0,2.0,0.0,0.0,1.0,"Fish, Seafood",3 oz. (85g),85.0,7.0
+Fish Sticks Fried,5,112.0,200.0,19.0,10.0,5.0,0.0,8.0,"Fish, Seafood",5 (112g),112.0,1.9
+Flounder,3 1/2 oz.,100.0,200.0,30.0,8.0,0.0,0.0,0.0,"Fish, Seafood",3 1/2 oz. (100g),100.0,3.75
+Haddock,3 oz.,85.0,135.0,16.0,5.0,4.0,0.0,6.0,"Fish, Seafood",3 oz. (85g),85.0,3.2
+Halibut,3 1/2 oz.,100.0,182.0,26.0,8.0,0.0,0.0,0.0,"Fish, Seafood",3 1/2 oz. (100g),100.0,3.25
+Herring,1 small,100.0,211.0,22.0,13.0,0.0,0.0,0.0,"Fish, Seafood",1 small (100g),100.0,1.6923076923076923
+Lobster,aver.,100.0,92.0,18.0,1.0,0.0,0.0,15.0,"Fish, Seafood",aver. (100g),100.0,18.0
+Mackerel,3 oz.,85.0,155.0,18.0,9.0,0.0,0.4,0.0,"Fish, Seafood",3 oz. (85g),85.0,2.0
+Oysters,6-8 med.,230.0,231.0,232.0,233.0,234.0,235.0,236.0,"Fish, Seafood",6-8 med. (230g),230.0,0.9957081545064378
+Oyster Stew,1 cup,85.0,125.0,19.0,6.0,1.0,0.0,0.0,"Fish, Seafood",1 cup (85g),85.0,3.1666666666666665
+Salmon,3 oz.,85.0,120.0,17.0,5.0,1.0,0.0,0.0,"Fish, Seafood",3 oz. (85g),85.0,3.4
+Sardines,3 oz.,85.0,180.0,22.0,9.0,4.0,0.0,0.0,"Fish, Seafood",3 oz. (85g),85.0,2.4444444444444446
+Scallops,3 1/2 oz.,100.0,104.0,18.0,8.0,0.0,0.0,10.0,"Fish, Seafood",3 1/2 oz. (100g),100.0,2.25
+Shad,3 oz.,85.0,170.0,20.0,10.0,0.0,0.0,0.0,"Fish, Seafood",3 oz. (85g),85.0,2.0
+Shrimp,3 oz.,85.0,110.0,23.0,1.0,0.0,0.0,0.0,"Fish, Seafood",3 oz. (85g),85.0,23.0
+Swordfish,1 steak,100.0,180.0,27.0,6.0,0.0,0.0,0.0,"Fish, Seafood",1 steak (100g),100.0,4.5
+Tuna,3 oz.,85.0,170.0,25.0,7.0,3.0,0.0,0.0,"Fish, Seafood",3 oz. (85g),85.0,3.5714285714285716
+Artichoke,1 large,100.0,132.0,2.0,8.0,0.0,2.0,10.0,Vegetables A-E,1 large (100g),100.0,0.25
+Asparagus,6 spears,96.0,18.0,1.0,8.0,0.0,0.5,3.0,Vegetables A-E,6 spears (96g),96.0,0.125
+Beans,1 cup,125.0,25.0,1.0,8.0,0.0,0.8,6.0,Vegetables A-E,1 cup (125g),125.0,0.125
+Lima,1 cup,160.0,140.0,8.0,8.0,0.0,3.0,24.0,Vegetables A-E,1 cup (160g),160.0,1.0
+"Lima, Dry, Cooked",1 cup,192.0,260.0,16.0,8.0,0.0,2.0,48.0,Vegetables A-E,1 cup (192g),192.0,2.0
+"Navy, Baked With Pork",3/4 cup,200.0,250.0,11.0,6.0,6.0,2.0,37.0,Vegetables A-E,3/4 cup (200g),200.0,1.8333333333333333
+Red Kidney,1 cup,260.0,230.0,15.0,1.0,0.0,2.5,42.0,Vegetables A-E,1 cup (260g),260.0,15.0
+Bean Sprouts,1 cup,50.0,17.0,1.0,8.0,0.0,0.3,3.0,Vegetables A-E,1 cup (50g),50.0,0.125
+Beet Greens,1 cup,100.0,27.0,2.0,8.0,0.0,1.4,6.0,Vegetables A-E,1 cup (100g),100.0,0.25
+Beetroots,1 cup,165.0,1.0,12.0,0.0,0.0,0.4,0.8,Vegetables A-E,1 cup (165g),165.0,0.0
+Broccoli,1 cup,150.0,45.0,5.0,8.0,0.0,1.9,8.0,Vegetables A-E,1 cup (150g),150.0,0.625
+Brussels Sprouts,1 cup,130.0,60.0,6.0,8.0,0.0,1.7,12.0,Vegetables A-E,1 cup (130g),130.0,0.75
+Sauerkraut,1 cup,150.0,32.0,1.0,8.0,0.0,1.2,7.0,Vegetables A-E,1 cup (150g),150.0,0.125
+Steamed Cabbage,1 cup,170.0,40.0,2.0,8.0,0.0,1.3,9.0,Vegetables A-E,1 cup (170g),170.0,0.25
+Carrots,1 cup,150.0,45.0,1.0,8.0,0.0,0.9,10.0,Vegetables A-E,1 cup (150g),150.0,0.125
+"Raw, Grated",1 cup,110.0,45.0,1.0,8.0,0.0,1.2,10.0,Vegetables A-E,1 cup (110g),110.0,0.125
+"Strips, From Raw",1 mad.,50.0,20.0,4.0,8.0,0.0,0.5,5.0,Vegetables A-E,1 mad. (50g),50.0,0.5
+Cauliflower,1 cup,120.0,30.0,3.0,8.0,0.0,1.0,6.0,Vegetables A-E,1 cup (120g),120.0,0.375
+Celery,1 cup,100.0,20.0,1.0,8.0,0.0,1.0,4.0,Vegetables A-E,1 cup (100g),100.0,0.125
+Stalk Raw,1 large,40.0,5.0,1.0,8.0,0.0,0.3,1.0,Vegetables A-E,1 large (40g),40.0,0.125
+Chard Steamed,1 cup,150.0,30.0,2.0,8.0,0.0,1.4,7.0,Vegetables A-E,1 cup (150g),150.0,0.25
+Collards,1 cup,150.0,51.0,5.0,8.0,0.0,2.0,8.0,Vegetables A-E,1 cup (150g),150.0,0.625
+Corn,1 ear,100.0,92.0,3.0,1.0,0.0,0.8,21.0,Vegetables A-E,1 ear (100g),100.0,3.0
+Cooked Or Canned,1 cup,200.0,170.0,5.0,8.0,0.0,1.6,41.0,Vegetables A-E,1 cup (200g),200.0,0.625
+Cucumbers,8,50.0,6.0,4.0,0.0,0.0,0.2,1.0,Vegetables A-E,8 (50g),50.0,0.0
+Dandelion Greens,1 cup,180.0,80.0,5.0,1.0,0.0,3.2,16.0,Vegetables A-E,1 cup (180g),180.0,5.0
+Eggplant,1 cup,180.0,30.0,2.0,8.0,0.0,1.0,9.0,Vegetables A-E,1 cup (180g),180.0,0.25
+Endive,2 oz.,57.0,10.0,1.0,8.0,0.0,0.6,2.0,Vegetables A-E,2 oz. (57g),57.0,0.125
+Kale,1 cup,110.0,45.0,4.0,1.0,0.0,0.9,8.0,Vegetables F-P,1 cup (110g),110.0,4.0
+Kohlrabi,1 cup,140.0,40.0,2.0,8.0,0.0,1.5,9.0,Vegetables F-P,1 cup (140g),140.0,0.25
+"Lambs Quarters, Steamed",1 cup,150.0,48.0,5.0,8.0,0.0,3.2,7.0,Vegetables F-P,1 cup (150g),150.0,0.625
+Lentils,1 cup,200.0,212.0,15.0,8.0,0.0,2.4,38.0,Vegetables F-P,1 cup (200g),200.0,1.875
+Lettuce,1/4 head,100.0,14.0,1.0,8.0,0.0,0.5,2.0,Vegetables F-P,1/4 head (100g),100.0,0.125
+Iceberg,1/4 head,100.0,13.0,4.0,8.0,0.0,0.5,3.0,Vegetables F-P,1/4 head (100g),100.0,0.5
+Mushrooms Canned,4,120.0,12.0,2.0,8.0,0.0,0.4,4.0,Vegetables F-P,4 (120g),120.0,0.25
+Mustard Greens,1,140.0,30.0,3.0,8.0,0.0,1.2,6.0,Vegetables F-P,1 (140g),140.0,0.375
+Okra,1 1/3 cups,100.0,32.0,1.0,8.0,0.0,1.0,7.0,Vegetables F-P,1 1/3 cups (100g),100.0,0.125
+Onions,1,210.0,80.0,2.0,8.0,0.0,1.6,18.0,Vegetables F-P,1 (210g),210.0,0.25
+"Raw, Green",6 small,50.0,22.0,4.0,8.0,0.0,1.0,5.0,Vegetables F-P,6 small (50g),50.0,0.5
+Parsley,2 T.,50.0,2.0,4.0,8.0,0.0,0.4,15.0,Vegetables F-P,2 T. (50g),50.0,0.5
+Parsnips,1 cup,155.0,95.0,2.0,1.0,0.0,3.0,22.0,Vegetables F-P,1 cup (155g),155.0,2.0
+Peas,1 cup,100.0,66.0,3.0,8.0,0.0,0.1,13.0,Vegetables F-P,1 cup (100g),100.0,0.375
+"Fresh, Steamed Peas",1 cup,100.0,70.0,5.0,8.0,0.0,2.2,12.0,Vegetables R-Z,1 cup (100g),100.0,0.625
+Frozen Peas,1 cup,100.0,132.0,5.0,8.0,0.0,1.8,12.0,Vegetables R-Z,1 cup (100g),100.0,0.625
+Split Cooked Peas,4 cups,100.0,115.0,8.0,8.0,0.0,0.4,21.0,Vegetables R-Z,4 cups (100g),100.0,1.0
+Heated Peas,1 cup,100.0,53.0,3.0,8.0,0.0,1.0,10.0,Vegetables R-Z,1 cup (100g),100.0,0.375
+Peppers Canned,1 pod,38.0,10.0,4.0,8.0,0.0,0.4,2.0,Vegetables R-Z,1 pod (38g),38.0,0.5
+"Peppers Raw, Green, Sweet",1 large,100.0,25.0,1.0,8.0,0.0,1.4,6.0,Vegetables R-Z,1 large (100g),100.0,0.125
+Peppers With Beef And Crumbs,1 med.,150.0,255.0,19.0,9.0,8.0,1.0,24.0,Vegetables R-Z,1 med. (150g),150.0,2.111111111111111
+"Potatoes, Baked",1 med.,100.0,100.0,2.0,8.0,0.0,0.5,22.0,Vegetables R-Z,1 med. (100g),100.0,0.25
+French-Fried,10 pieces,60.0,155.0,1.0,7.0,3.0,0.4,20.0,Vegetables R-Z,10 pieces (60g),60.0,0.14285714285714285
+Potatoes Mashed With Milk And Butter,1 cup,200.0,230.0,4.0,12.0,11.0,0.7,28.0,Vegetables R-Z,1 cup (200g),200.0,0.3333333333333333
+"Potatoes, Pan-Tried",3/4 cup,100.0,268.0,4.0,14.0,6.0,0.4,33.0,Vegetables R-Z,3/4 cup (100g),100.0,0.2857142857142857
+Scalloped With Cheese Potatoes,3/4 cup,100.0,145.0,6.0,8.0,7.0,0.4,14.0,Vegetables R-Z,3/4 cup (100g),100.0,0.75
+Steamed Potatoes Before Peeling,1 med.,100.0,80.0,2.0,8.0,0.0,0.4,19.0,Vegetables R-Z,1 med. (100g),100.0,0.25
+Potato Chips,10,20.0,110.0,1.0,7.0,4.0,0.4,10.0,Vegetables R-Z,10 (20g),20.0,0.14285714285714285
+Radishes,5 small,50.0,10.0,4.0,0.0,0.0,0.3,2.0,Vegetables R-Z,5 small (50g),50.0,0.0
+Rutabagas,4 cups,100.0,32.0,4.0,0.0,0.0,1.4,8.0,Vegetables R-Z,4 cups (100g),100.0,0.0
+Soybeans,1 cup,200.0,260.0,22.0,11.0,0.0,3.2,20.0,Vegetables R-Z,1 cup (200g),200.0,2.0
+Spinach,1 cup,100.0,26.0,3.0,8.0,0.0,1.0,3.0,Vegetables R-Z,1 cup (100g),100.0,0.375
+Squash,1 cup,210.0,35.0,1.0,8.0,0.0,0.6,8.0,Vegetables R-Z,1 cup (210g),210.0,0.125
+"Winter, Mashed",1 cup,200.0,95.0,4.0,8.0,0.0,2.6,23.0,Vegetables R-Z,1 cup (200g),200.0,0.5
+Sweet Potatoes,1 med.,110.0,155.0,2.0,1.0,0.0,1.0,36.0,Vegetables R-Z,1 med. (110g),110.0,2.0
+Candied,1 med.,175.0,235.0,2.0,6.0,5.0,1.5,80.0,Vegetables R-Z,1 med. (175g),175.0,0.3333333333333333
+Tomatoes,1 cup,240.0,50.0,2.0,8.0,0.0,1.0,9.0,Vegetables R-Z,1 cup (240g),240.0,0.25
+"Raw, 2 By 2 1/2",1 med.,150.0,30.0,1.0,8.0,0.0,0.6,6.0,Vegetables R-Z,1 med. (150g),150.0,0.125
+Tomato Juice,1 cup,240.0,50.0,2.0,8.0,0.0,0.6,10.0,Vegetables R-Z,1 cup (240g),240.0,0.25
+Tomato Catsup,1 T.,17.0,15.0,4.0,8.0,0.0,0.4,4.0,Vegetables R-Z,1 T. (17g),17.0,0.5
+Turnip Greens,1 cup,145.0,45.0,4.0,1.0,0.0,1.8,8.0,Vegetables R-Z,1 cup (145g),145.0,4.0
+"Turnips, Steamed",1 cup,155.0,40.0,1.0,8.0,0.0,1.8,9.0,Vegetables R-Z,1 cup (155g),155.0,0.125
+"Watercress Stems, Raw",1 cup,50.0,9.0,1.0,8.0,0.0,0.3,1.0,Fruits A-F,1 cup (50g),50.0,0.125
+Apple Juice Canned,1 cup,250.0,125.0,4.0,0.0,0.0,0.0,34.0,Fruits A-F,1 cup (250g),250.0,0.0
+Apple Vinegar,1/3 cup,100.0,14.0,4.0,0.0,0.0,0.0,3.0,Fruits A-F,1/3 cup (100g),100.0,0.0
+"Apples, Raw",1 med,130.0,70.0,4.0,8.0,0.0,1.0,18.0,Fruits A-F,1 med (130g),130.0,0.5
+Stewed Or Canned,1 cup,240.0,100.0,4.0,8.0,0.0,2.0,26.0,Fruits A-F,1 cup (240g),240.0,0.5
+Apricots,1 cup,250.0,220.0,2.0,8.0,0.0,1.0,57.0,Fruits A-F,1 cup (250g),250.0,0.25
+"Dried, Uncooked",1/2 cup,75.0,220.0,4.0,8.0,0.0,1.0,50.0,Fruits A-F,1/2 cup (75g),75.0,0.5
+Fresh,3 med.,114.0,55.0,1.0,8.0,0.0,0.7,14.0,Fruits A-F,3 med. (114g),114.0,0.125
+"Nectar, Or Juice",1 cup,250.0,140.0,1.0,8.0,0.0,2.0,36.0,Fruits A-F,1 cup (250g),250.0,0.125
+Avocado,1/2 large,108.0,185.0,2.0,18.0,12.0,1.8,6.0,Fruits A-F,1/2 large (108g),108.0,0.1111111111111111
+Banana,1 med.,150.0,85.0,1.0,8.0,0.0,0.9,23.0,Fruits A-F,1 med. (150g),150.0,0.125
+Blackberries,1 cup,144.0,85.0,2.0,1.0,0.0,6.6,19.0,Fruits A-F,1 cup (144g),144.0,2.0
+Blueberries,1 cup,250.0,245.0,1.0,8.0,0.0,2.0,65.0,Fruits A-F,1 cup (250g),250.0,0.125
+Cantaloupe,1/2 med.,380.0,40.0,1.0,8.0,0.0,2.2,9.0,Fruits A-F,1/2 med. (380g),380.0,0.125
+Cherries,1 cup,257.0,100.0,2.0,1.0,0.0,2.0,26.0,Fruits A-F,1 cup (257g),257.0,2.0
+"Fresh, Raw",1 cup,114.0,65.0,1.0,8.0,0.0,0.8,15.0,Fruits A-F,1 cup (114g),114.0,0.125
+Cranberry Sauce Sweetened,1 cup,277.0,512.5,4.0,8.0,0.0,1.2,142.0,Fruits A-F,1 cup (277g),277.0,0.5
+Dates,1 cup,178.0,505.0,4.0,8.0,0.0,3.6,134.0,Fruits A-F,1 cup (178g),178.0,0.5
+Figs,2,42.0,120.0,2.0,8.0,0.0,1.9,30.0,Fruits A-F,2 (42g),42.0,0.25
+"Fresh, Raw Figs",3 med.,114.0,90.0,2.0,8.0,0.0,1.0,22.0,Fruits A-F,3 med. (114g),114.0,0.25
+Figs Canned With Syrup,3,115.0,130.0,1.0,8.0,0.0,1.0,32.0,Fruits A-F,3 (115g),115.0,0.125
+"Fruit Cocktail, Canned",1 cup,256.0,195.0,1.0,8.0,0.0,0.5,50.0,Fruits A-F,1 cup (256g),256.0,0.125
+Grapefruit Sections,1 cup,250.0,170.0,1.0,8.0,0.0,0.5,44.0,Fruits G-P,1 cup (250g),250.0,0.125
+"Grapefruit, Fresh, 5"" Diameter",1/2,285.0,50.0,1.0,8.0,0.0,1.0,14.0,Fruits G-P,1/2 (285g),285.0,0.125
+Grapefruit Juice,1 cup,250.0,100.0,1.0,8.0,0.0,1.0,24.0,Fruits G-P,1 cup (250g),250.0,0.125
+Grapes,1 cup,153.0,70.0,1.0,8.0,0.0,0.8,16.0,Fruits G-P,1 cup (153g),153.0,0.125
+"European, As Muscat, Tokay",1 cup,160.0,100.0,1.0,8.0,0.0,0.7,26.0,Fruits G-P,1 cup (160g),160.0,0.125
+Grape Juice,1 cup,250.0,160.0,1.0,8.0,0.0,0.4,42.0,Fruits G-P,1 cup (250g),250.0,0.125
+Lemon Juice,1/2 cup,125.0,30.0,4.0,8.0,0.0,0.4,10.0,Fruits G-P,1/2 cup (125g),125.0,0.5
+Lemonade Concentratefrozen,6-oz. can,220.0,430.0,4.0,8.0,0.0,0.4,112.0,Fruits G-P,6-oz. can (220g),220.0,0.5
+Limeade Concentrate Frozen,6-oz. can,218.0,405.0,4.0,8.0,0.0,0.4,108.0,Fruits G-P,6-oz. can (218g),218.0,0.5
+Olives Large,10,65.0,72.0,1.0,10.0,9.0,0.8,3.0,Fruits G-P,10 (65g),65.0,0.1
+Olivesripe,10,65.0,105.0,1.0,13.0,12.0,1.0,1.0,Fruits G-P,10 (65g),65.0,0.07692307692307693
+"Oranges 3"" Diameter",1 med.,180.0,60.0,2.0,8.0,0.0,1.0,16.0,Fruits G-P,1 med. (180g),180.0,0.25
+Orange Juice,8 oz. or,250.0,112.0,2.0,8.0,0.0,0.2,25.0,Fruits G-P,8 oz. or (250g),250.0,0.25
+Frozen,6-oz. can,210.0,330.0,2.0,8.0,0.0,0.4,78.0,Fruits G-P,6-oz. can (210g),210.0,0.25
+Papaya,1/2 med.,200.0,75.0,1.0,8.0,0.0,1.8,18.0,Fruits G-P,1/2 med. (200g),200.0,0.125
+Peaches,1 cup,257.0,200.0,1.0,8.0,0.0,1.0,52.0,Fruits G-P,1 cup (257g),257.0,0.125
+"Fresh, Raw",1 med.,114.0,35.0,1.0,8.0,0.0,0.6,10.0,Fruits G-P,1 med. (114g),114.0,0.125
+Pears,1 cup,255.0,195.0,1.0,8.0,0.0,2.0,50.0,Fruits G-P,1 cup (255g),255.0,0.125
+"Raw, 3 By 2V",1 med.,182.0,100.0,1.0,1.0,0.0,2.0,25.0,Fruits G-P,1 med. (182g),182.0,1.0
+Persimmons,1 med.,125.0,75.0,1.0,8.0,0.0,2.0,20.0,Fruits G-P,1 med. (125g),125.0,0.125
+Pineapple,1 large slice,122.0,95.0,4.0,8.0,0.0,0.4,26.0,Fruits G-P,1 large slice (122g),122.0,0.5
+Pineapple Crushed,1 cup,260.0,205.0,1.0,8.0,0.0,0.7,55.0,Fruits G-P,1 cup (260g),260.0,0.125
+"Raw, Diced",1 cup,140.0,75.0,1.0,8.0,0.0,0.6,19.0,Fruits G-P,1 cup (140g),140.0,0.125
+Pineapple Juice,1 cup,250.0,120.0,1.0,8.0,0.0,0.2,32.0,Fruits G-P,1 cup (250g),250.0,0.125
+Plums,1 cup,256.0,185.0,1.0,8.0,0.0,0.7,50.0,Fruits G-P,1 cup (256g),256.0,0.125
+"Raw, 2"" Diameter",1,60.0,30.0,4.0,8.0,0.0,0.2,7.0,Fruits G-P,1 (60g),60.0,0.5
+Prunes,1 cup,270.0,300.0,3.0,1.0,0.0,0.8,81.0,Fruits G-P,1 cup (270g),270.0,3.0
+Prune Juice,1 cup,240.0,170.0,1.0,8.0,0.0,0.7,45.0,Fruits G-P,1 cup (240g),240.0,0.125
+Raisins,1/2 cup,88.0,230.0,2.0,8.0,0.0,0.7,82.0,Fruits R-Z,1/2 cup (88g),88.0,0.25
+Raspberries,1/2 cup,100.0,100.0,4.0,8.0,0.0,2.0,25.0,Fruits R-Z,1/2 cup (100g),100.0,0.5
+"Raw, Red",3/4 cup,100.0,57.0,4.0,8.0,0.0,5.0,14.0,Fruits R-Z,3/4 cup (100g),100.0,0.5
+Rhubarb Sweetened,1 cup,270.0,385.0,1.0,8.0,0.0,1.9,98.0,Fruits R-Z,1 cup (270g),270.0,0.125
+Strawberries,1 cup,227.0,242.0,1.0,8.0,0.0,1.3,60.0,Fruits R-Z,1 cup (227g),227.0,0.125
+Raw,1 cup,149.0,54.0,4.0,8.0,0.0,1.9,12.0,Fruits R-Z,1 cup (149g),149.0,0.5
+Tangerines,I med.,114.0,40.0,1.0,8.0,0.0,1.0,10.0,Fruits R-Z,I med. (114g),114.0,0.125
+Watermelon,1 wedge,925.0,120.0,2.0,1.0,0.0,3.6,29.0,Fruits R-Z,1 wedge (925g),925.0,2.0
+Biscuits,1,38.0,130.0,3.0,4.0,3.0,0.4,18.0,"Breads, Cereals, Fastfood,Grains",1 (38g),38.0,0.75
+Bran Flakes,1 cup,25.0,117.0,3.0,8.0,0.0,0.1,32.0,"Breads, Cereals, Fastfood,Grains",1 cup (25g),25.0,0.375
+"Bread, Cracked Wheat",1 slice,23.0,60.0,2.0,1.0,1.0,0.1,12.0,"Breads, Cereals, Fastfood,Grains",1 slice (23g),23.0,2.0
+Rye,1 slice,23.0,55.0,2.0,1.0,1.0,0.1,12.0,"Breads, Cereals, Fastfood,Grains",1 slice (23g),23.0,2.0
+"White, 20 Slices, Or",1-lb. loaf,454.0,512.5,39.0,15.0,12.0,9.0,229.0,"Breads, Cereals, Fastfood,Grains",1-lb. loaf (454g),454.0,2.6
+Whole-Wheat,1-lb. loaf,454.0,512.5,48.0,14.0,10.0,67.5,216.0,"Breads, Cereals, Fastfood,Grains",1-lb. loaf (454g),454.0,3.4285714285714284
+Whole-Wheat,1 slice,23.0,55.0,2.0,1.0,0.0,0.31,11.0,"Breads, Cereals, Fastfood,Grains",1 slice (23g),23.0,2.0
+Corn Bread Ground Meal,1 serving,50.0,100.0,3.0,4.0,2.0,0.3,15.0,"Breads, Cereals, Fastfood,Grains",1 serving (50g),50.0,0.75
+Cornflakes,1 cup,25.0,110.0,2.0,8.0,0.0,0.1,25.0,"Breads, Cereals, Fastfood,Grains",1 cup (25g),25.0,0.25
+Corn Grits Cooked,1 cup,242.0,120.0,8.0,8.0,0.0,0.2,27.0,"Breads, Cereals, Fastfood,Grains",1 cup (242g),242.0,1.0
+Corn Meal,1 cup,118.0,360.0,9.0,4.0,2.0,1.6,74.0,"Breads, Cereals, Fastfood,Grains",1 cup (118g),118.0,2.25
+Crackers,2 med.,14.0,55.0,1.0,1.0,0.0,0.4,10.0,"Breads, Cereals, Fastfood,Grains",2 med. (14g),14.0,1.0
+"Soda, 2 1/2 Square",2,11.0,45.0,1.0,1.0,0.0,0.4,8.0,"Breads, Cereals, Fastfood,Grains",2 (11g),11.0,1.0
+Farina,1 cup,238.0,105.0,3.0,8.0,0.0,8.0,22.0,"Breads, Cereals, Fastfood,Grains",1 cup (238g),238.0,0.375
+Flour,1 cup,110.0,460.0,39.0,22.0,0.0,2.9,33.0,"Breads, Cereals, Fastfood,Grains",1 cup (110g),110.0,1.7727272727272727
+Wheat (All Purpose),1 cup,110.0,400.0,12.0,1.0,0.0,0.3,84.0,"Breads, Cereals, Fastfood,Grains",1 cup (110g),110.0,12.0
+Wheat (Whole),1 cup,120.0,390.0,13.0,2.0,0.0,2.8,79.0,"Breads, Cereals, Fastfood,Grains",1 cup (120g),120.0,6.5
+Macaroni,1 cup,140.0,155.0,5.0,1.0,0.0,0.1,32.0,"Breads, Cereals, Fastfood,Grains",1 cup (140g),140.0,5.0
+Baked With Cheese,1 cup,220.0,475.0,18.0,25.0,24.0,0.4,44.0,"Breads, Cereals, Fastfood,Grains",1 cup (220g),220.0,0.72
+Muffins,1,48.0,135.0,4.0,5.0,4.0,0.4,19.0,"Breads, Cereals, Fastfood,Grains",1 (48g),48.0,0.8
+Noodles,1 cup,160.0,200.0,7.0,2.0,2.0,0.1,37.0,"Breads, Cereals, Fastfood,Grains",1 cup (160g),160.0,3.5
+Oatmeal,1 cup,236.0,150.0,5.0,3.0,2.0,4.6,26.0,"Breads, Cereals, Fastfood,Grains",1 cup (236g),236.0,1.6666666666666667
+"Pancakes 4"" Diam.",4,108.0,250.0,7.0,9.0,0.0,0.1,28.0,"Breads, Cereals, Fastfood,Grains",4 (108g),108.0,0.7777777777777778
+"Wheat, Pancakes 4"" Diam.",4,108.0,250.0,7.0,9.0,0.0,0.1,28.0,"Breads, Cereals, Fastfood,Grains",4 (108g),108.0,0.7777777777777778
+"Pizza 14"" Diam.",1 section,75.0,180.0,8.0,6.0,5.0,0.4,23.0,"Breads, Cereals, Fastfood,Grains",1 section (75g),75.0,1.3333333333333333
+Popcorn Salted,2 cups,28.0,152.0,3.0,7.0,2.0,0.5,20.0,"Breads, Cereals, Fastfood,Grains",2 cups (28g),28.0,0.42857142857142855
+Puffed Rice,1 cup,14.0,55.0,4.0,8.0,0.0,0.4,12.0,"Breads, Cereals, Fastfood,Grains",1 cup (14g),14.0,0.5
+Puffed Wheat Presweetened,1 cup,28.0,105.0,1.0,8.0,0.0,0.6,26.0,"Breads, Cereals, Fastfood,Grains",1 cup (28g),28.0,0.125
+Rice,1 cup,208.0,512.5,15.0,3.0,0.0,1.2,154.0,"Breads, Cereals, Fastfood,Grains",1 cup (208g),208.0,5.0
+Converted,1 cup,187.0,512.5,14.0,8.0,0.0,0.4,142.0,"Breads, Cereals, Fastfood,Grains",1 cup (187g),187.0,1.75
+White,1 cup,191.0,512.5,14.0,8.0,0.0,0.3,150.0,"Breads, Cereals, Fastfood,Grains",1 cup (191g),191.0,1.75
+Rice Flakes,1 cup,30.0,115.0,2.0,8.0,0.0,0.1,26.0,"Breads, Cereals, Fastfood,Grains",1 cup (30g),30.0,0.25
+Rice Polish,1/2 cup,50.0,132.0,6.0,6.0,0.0,1.2,28.0,"Breads, Cereals, Fastfood,Grains",1/2 cup (50g),50.0,1.0
+Rolls,1 large,50.0,411.0,3.0,12.0,11.0,0.1,23.0,"Breads, Cereals, Fastfood,Grains",1 large (50g),50.0,0.25
+Of Refined Flour,1,38.0,115.0,3.0,2.0,2.0,0.4,20.0,"Breads, Cereals, Fastfood,Grains",1 (38g),38.0,1.5
+Whole-Wheat,1,40.0,102.0,4.0,1.0,0.0,0.1,20.0,"Breads, Cereals, Fastfood,Grains",1 (40g),40.0,4.0
+Spaghetti With Meat Sauce,1 cup,250.0,285.0,13.0,10.0,6.0,0.5,35.0,"Breads, Cereals, Fastfood,Grains",1 cup (250g),250.0,1.3
+With Tomatoes And Cheese,1 cup,250.0,210.0,6.0,5.0,3.0,0.5,36.0,"Breads, Cereals, Fastfood,Grains",1 cup (250g),250.0,1.2
+Spanish Rice,1 cup,250.0,217.0,4.0,4.0,0.0,1.2,40.0,"Breads, Cereals, Fastfood,Grains",1 cup (250g),250.0,1.0
+Shredded Wheat Biscuit,1,28.0,100.0,3.0,1.0,0.0,0.7,23.0,"Breads, Cereals, Fastfood,Grains",1 (28g),28.0,3.0
+Waffles,1,75.0,240.0,8.0,9.0,1.0,0.1,30.0,"Breads, Cereals, Fastfood,Grains",1 (75g),75.0,0.8888888888888888
+Wheat Germ,1 cup,68.0,245.0,17.0,7.0,3.0,2.5,34.0,"Breads, Cereals, Fastfood,Grains",1 cup (68g),68.0,2.4285714285714284
+Wheat-Germ Cereal Toasted,1 cup,65.0,260.0,20.0,7.0,3.0,2.5,36.0,"Breads, Cereals, Fastfood,Grains",1 cup (65g),65.0,2.857142857142857
+Wheat Meal Cereal Unrefined,3/4 cup,30.0,103.0,4.0,1.0,0.0,0.7,25.0,"Breads, Cereals, Fastfood,Grains",3/4 cup (30g),30.0,4.0
+"Wheat, Cooked",3/4 cup,200.0,275.0,12.0,1.0,0.0,4.4,35.0,"Breads, Cereals, Fastfood,Grains",3/4 cup (200g),200.0,12.0
+Bean Soups,1 cup,250.0,190.0,8.0,5.0,4.0,0.6,30.0,Soups,1 cup (250g),250.0,1.6
+Beef Soup,1 cup,250.0,100.0,6.0,4.0,4.0,0.5,11.0,Soups,1 cup (250g),250.0,1.5
+Bouillon,1 cup,240.0,24.0,5.0,0.0,0.0,0.0,0.0,Soups,1 cup (240g),240.0,0.0
+Chicken Soup,1 cup,250.0,75.0,4.0,2.0,2.0,0.0,10.0,Soups,1 cup (250g),250.0,2.0
+Clam Chowder,1 cup,255.0,85.0,5.0,2.0,8.0,0.5,12.0,Soups,1 cup (255g),255.0,2.5
+Cream Soups,1 cup,255.0,200.0,7.0,12.0,11.0,1.2,18.0,Soups,1 cup (255g),255.0,0.5833333333333334
+Noodle,1 cup,250.0,115.0,6.0,4.0,3.0,0.2,13.0,Soups,1 cup (250g),250.0,1.5
+Split-Pea Soup,1 cup,250.0,147.0,8.0,3.0,3.0,0.5,25.0,Soups,1 cup (250g),250.0,2.6666666666666665
+Tomato Soup,1 cup,245.0,175.0,6.0,7.0,6.0,0.5,22.0,Soups,1 cup (245g),245.0,0.8571428571428571
+Vegetable,1 cup,250.0,80.0,4.0,2.0,2.0,0.0,14.0,Soups,1 cup (250g),250.0,2.0
+Apple Betty,1 serving,100.0,150.0,1.0,4.0,0.0,0.5,29.0,"Desserts, Sweets",1 serving (100g),100.0,0.25
+Bread Pudding,3/4 cup,200.0,374.0,11.0,12.0,11.0,0.2,56.0,"Desserts, Sweets",3/4 cup (200g),200.0,0.9166666666666666
+Cakes,1 slice,40.0,110.0,3.0,8.0,0.0,0.0,23.0,"Desserts, Sweets",1 slice (40g),40.0,0.375
+Chocolate Fudge,1 slice,120.0,420.0,5.0,14.0,12.0,0.3,70.0,"Desserts, Sweets",1 slice (120g),120.0,0.35714285714285715
+Cupcake,1,50.0,160.0,3.0,3.0,2.0,0.4,31.0,"Desserts, Sweets",1 (50g),50.0,1.0
+Fruit Cake,1 slice,30.0,105.0,2.0,4.0,3.0,0.2,17.0,"Desserts, Sweets",1 slice (30g),30.0,0.5
+Gingerbread,1 slice,55.0,180.0,2.0,7.0,6.0,0.4,28.0,"Desserts, Sweets",1 slice (55g),55.0,0.2857142857142857
+"Plain, With No Icing",1 slice,55.0,180.0,4.0,5.0,4.0,0.4,31.0,"Desserts, Sweets",1 slice (55g),55.0,0.8
+Sponge Cake,1 slice,40.0,115.0,3.0,2.0,2.0,0.0,22.0,"Desserts, Sweets",1 slice (40g),40.0,1.5
+Candy,5,25.0,104.0,4.0,3.0,3.0,0.0,19.0,"Desserts, Sweets",5 (25g),25.0,1.3333333333333333
+Chocolate Creams,2,30.0,130.0,4.0,4.0,4.0,0.0,24.0,"Desserts, Sweets",2 (30g),30.0,1.0
+Fudge,2 pieces,90.0,370.0,4.0,12.0,11.0,0.1,80.0,"Desserts, Sweets",2 pieces (90g),90.0,0.3333333333333333
+Hard Candies,1 oz.,28.0,90.0,4.0,0.0,0.0,0.0,28.0,"Desserts, Sweets",1 oz. (28g),28.0,0.0
+Marshmallows,5,30.0,98.0,1.0,0.0,0.0,0.0,23.0,"Desserts, Sweets",5 (30g),30.0,0.0
+Milk Chocolate,2-oz. bar,56.0,290.0,2.0,6.0,6.0,0.2,44.0,"Desserts, Sweets",2-oz. bar (56g),56.0,0.3333333333333333
+Chocolate Syrup,2 T.,40.0,80.0,4.0,8.0,0.0,0.0,22.0,"Desserts, Sweets",2 T. (40g),40.0,0.5
+Doughnuts,1,33.0,135.0,2.0,7.0,4.0,0.4,17.0,"Desserts, Sweets",1 (33g),33.0,0.2857142857142857
+"Gelatin, Made With Water",1 cup,239.0,155.0,4.0,8.0,0.0,0.0,36.0,"Desserts, Sweets",1 cup (239g),239.0,0.5
+Honey,2 T.,42.0,120.0,4.0,0.0,0.0,0.0,30.0,"Jams, Jellies",2 T. (42g),42.0,0.0
+Ice Cream,2 cups,300.0,250.0,0.0,0.0,12.0,10.0,0.0,"Desserts, Sweets",2 cups (300g),300.0,0.0
+Ices,1 cup,150.0,117.0,0.0,0.0,0.0,0.0,48.0,"Desserts, Sweets",1 cup (150g),150.0,0.0
+Preserves,1 T.,20.0,55.0,0.0,0.0,0.0,0.4,14.0,"Jams, Jellies",1 T. (20g),20.0,0.0
+Jellies,1 T.,20.0,50.0,0.0,0.0,0.0,0.0,13.0,"Jams, Jellies",1 T. (20g),20.0,0.0
+Molasses,1 T.,20.0,45.0,0.0,0.0,0.0,8.0,11.0,"Jams, Jellies",1 T. (20g),20.0,0.0
+Cane Syrup,1 T.,20.0,50.0,0.0,0.0,0.0,0.0,13.0,"Jams, Jellies",1 T. (20g),20.0,0.0
+"9"" Diam. Pie",1 slice,135.0,330.0,3.0,13.0,11.0,0.1,53.0,"Desserts, Sweets",1 slice (135g),135.0,0.23076923076923078
+Cherry Pie,1 slice,135.0,340.0,3.0,13.0,11.0,0.1,55.0,"Desserts, Sweets",1 slice (135g),135.0,0.23076923076923078
+Custard,1 slice,130.0,265.0,7.0,11.0,10.0,0.0,34.0,"Desserts, Sweets",1 slice (130g),130.0,0.6363636363636364
+Lemon Meringue,1 slice,120.0,300.0,4.0,12.0,10.0,0.1,45.0,"Desserts, Sweets",1 slice (120g),120.0,0.3333333333333333
+Mince,1 slice,135.0,340.0,3.0,9.0,8.0,0.7,62.0,"Desserts, Sweets",1 slice (135g),135.0,0.3333333333333333
+Pumpkin Pie,1 slice,130.0,265.0,5.0,12.0,11.0,8.0,34.0,"Desserts, Sweets",1 slice (130g),130.0,0.4166666666666667
+Puddings Sugar,1 cup,200.0,512.5,0.0,0.0,0.0,0.0,199.0,"Desserts, Sweets",1 cup (200g),200.0,0.0
+3 Teaspoons Sugar,1 T.,12.0,50.0,0.0,0.0,0.0,0.0,12.0,"Desserts, Sweets",1 T. (12g),12.0,0.0
+"Brown, Firm-Packed, Dark Sugar",1 cup,220.0,512.5,0.0,8.0,0.0,0.0,210.0,"Jams, Jellies",1 cup (220g),220.0,0.0
+Syrup,2 T.,40.0,100.0,0.0,0.0,0.0,0.0,25.0,"Jams, Jellies",2 T. (40g),40.0,0.0
+Table Blends Sugar,2 T.,40.0,110.0,0.0,0.0,0.0,0.0,29.0,"Jams, Jellies",2 T. (40g),40.0,0.0
+Tapioca Cream Pudding,1 cup,250.0,335.0,10.0,10.0,9.0,0.0,42.0,"Desserts, Sweets",1 cup (250g),250.0,1.0
+Almonds,1/2 cup,70.0,425.0,13.0,38.0,28.0,1.8,13.0,Seeds And Nuts,1/2 cup (70g),70.0,0.34210526315789475
+Roasted And Salted,1/2 cup,70.0,439.0,13.0,40.0,31.0,1.8,13.0,Seeds And Nuts,1/2 cup (70g),70.0,0.325
+Brazil Nuts,1/2 cup,70.0,457.0,10.0,47.0,31.0,2.0,7.0,Seeds And Nuts,1/2 cup (70g),70.0,0.2127659574468085
+Cashews,1/2 cup,70.0,392.0,12.0,32.0,28.0,0.9,20.0,Seeds And Nuts,1/2 cup (70g),70.0,0.375
+Coconut Sweetened,1/2 cup,50.0,274.0,1.0,20.0,19.0,2.0,26.0,Seeds And Nuts,1/2 cup (50g),50.0,0.05
+Peanut Butter,1/3 cup,50.0,300.0,12.0,25.0,17.0,0.9,9.0,Seeds And Nuts,1/3 cup (50g),50.0,0.48
+"Peanut Butter, Natural",1/3 cup,50.0,284.0,13.0,24.0,10.0,0.9,8.0,Seeds And Nuts,1/3 cup (50g),50.0,0.5416666666666666
+Peanuts,1/3 cup,50.0,290.0,13.0,25.0,16.0,1.2,9.0,Seeds And Nuts,1/3 cup (50g),50.0,0.52
+Pecans,1/2 cup,52.0,343.0,5.0,35.0,25.0,1.1,7.0,Seeds And Nuts,1/2 cup (52g),52.0,0.14285714285714285
+Sesame Seeds,1/2 cup,50.0,280.0,9.0,24.0,13.0,3.1,10.0,Seeds And Nuts,1/2 cup (50g),50.0,0.375
+Sunflower Seeds,1/2 cup,50.0,280.0,12.0,26.0,7.0,1.9,10.0,Seeds And Nuts,1/2 cup (50g),50.0,0.46153846153846156
+Walnuts,1/2 cup,50.0,325.0,7.0,32.0,7.0,1.0,8.0,Seeds And Nuts,1/2 cup (50g),50.0,0.21875
+Beer,2 cups,480.0,228.0,4.0,0.0,0.0,0.0,8.0,"Drinks,Alcohol, Beverages",2 cups (480g),480.0,0.0
+Gin,1 oz.,28.0,70.0,0.0,0.0,0.0,0.0,15.0,"Drinks,Alcohol, Beverages",1 oz. (28g),28.0,0.0
+Wines,1/2 cup,120.0,164.0,4.0,0.0,0.0,0.0,9.0,"Drinks,Alcohol, Beverages",1/2 cup (120g),120.0,0.0
+Table (12.2% Alcohol),1/2 cup,120.0,100.0,4.0,0.0,0.0,0.0,5.0,"Drinks,Alcohol, Beverages",1/2 cup (120g),120.0,0.0
+Carbonated Drinks Artificially Sweetened,12 oz.,346.0,0.0,0.0,0.0,0.0,0.0,0.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Club Soda,12 oz.,346.0,0.0,0.0,0.0,0.0,0.0,0.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Cola Drinks,12 oz.,346.0,137.0,0.0,0.0,0.0,0.0,38.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Fruit-Flavored Soda,12 oz.,346.0,161.0,0.0,0.0,0.0,0.0,42.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Ginger Ale,12 oz.,346.0,105.0,0.0,0.0,0.0,0.0,28.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Root Beer,12 oz.,346.0,140.0,0.0,0.0,0.0,0.0,35.0,"Drinks,Alcohol, Beverages",12 oz. (346g),346.0,0.0
+Coffee,1 cup,230.0,3.0,4.0,0.0,0.0,0.0,1.0,"Drinks,Alcohol, Beverages",1 cup (230g),230.0,0.0
+Tea,1 cup,230.0,4.0,0.0,8.0,0.0,0.0,1.0,"Drinks,Alcohol, Beverages",1 cup (230g),230.0,0.0
