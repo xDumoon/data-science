@@ -1,0 +1,159 @@
+id,name,host_id,host_name,neighbourhood,latitude,longitude,room_type,price,minimum_nights,number_of_reviews,last_review,reviews_per_month,availability_365
+1128,Cozy Studio in Downtown,8060,Host_8060,Downtown,47.50167,-122.3035,Shared room,387,2,31,2023-02-28,3.39,41
+1045,Cozy House in Wallingford,7612,Host_7612,Capitol Hill,47.67028,-122.28679,SHARED ROOM,156,2,19,2023-10-04,3.51,28
+1134,Cozy Loft in Downtown,6663,Host_6663,Belltown,47.62113,-122.35745,ENTIRE HOME/APT,477,3,62,2023-03-27,1.27,107
+1068,Cozy Loft in Fremont,8342,Host_8342,Wallingford,47.71414,-122.26321,Shared room,510,2,129,2023-09-02,0.12,312
+1090,Cozy Apartment in Capitol Hill,9474,Host_9474,Belltown,47.50018,-122.26886,PRIVATE ROOM,295,4,77,2023-01-14,4.81,28
+1029,Cozy House in Wallingford,9658,Host_9658,Queen Anne,47.72657,-122.38383,PRIVATE ROOM,490,5,178,2023-09-01,1.33,223
+1096,Cozy Loft in Ballard,8104,Host_8104,Capitol Hill,47.54003,-122.26142,Private room,158,3,34,2023-03-11,3.02,112
+1098,Cozy Studio in Downtown,7454,Host_7454,  wallingford ,47.66757,-122.21267,Private room,104,3,39,2023-04-04,3.77,294
+1095,Cozy House in Queen Anne,9875,Host_9875,Belltown,47.57376,-122.30079,Entire home/apt,44,6,75,2023-08-08,2.56,163
+1140,Cozy Loft in Queen Anne,9029,Host_9029,Wallingford,47.40207,-122.20081,Entire home/apt,-150,2,103,2023-01-14,2.05,100
+1019,Cozy Apartment in Downtown,5474,Host_5474,Downtown,47.57911,-122.37233,Entire home/apt,109,1,151,2023-08-26,0.72,341
+1056,Cozy House in Wallingford,8073,Host_8073,Queen Anne,47.78617,-122.23862,Shared room,$571.00,6,138,2023-06-19,0.65,355
+1015,Cozy Loft in Queen Anne,8385,Host_8385,Fremont,47.53803,-122.2316,Entire home/apt,$366.00 USD,5,130,2023-05-08,1.78,221
+1069,Cozy Studio in Fremont,9551,Host_9551,Belltown,47.6676,-122.27683,Shared room,51,5,12,2023-01-04,1.73,286
+1024,Cozy Loft in Fremont,5975,Host_5975,Queen Anne,47.49686,-122.32024,Entire home/apt,206,5,78,2023-09-16,3.64,157
+1030,Cozy Apartment in Capitol Hill,6899,Host_6899,Ballard,47.71934,-122.31434,PRIVATE ROOM,212,6,61,2023-08-19,1.79,208
+1122,Cozy Loft in Wallingford,6722,Host_6722,Capitol Hill,47.73769,-122.3893,Private room,40,1,145,2023-04-13,0.87,295
+1109,,5870,Host_5870,Ballard,47.69909,-122.28389,Private room,550,5,29,2023-08-04,2.67,288
+1093,Cozy House in Ballard,8099,Host_8099,Downtown,47.5947,-122.33188,Shared room,$281.00,5,136,2023/25/10,0.52,295
+1065,Cozy Loft in Fremont,6981,Host_6981,Wallingford,47.75511,-122.21331,Entire home/apt,552,2,150,2023-01-11,0.37,361
+1114,Cozy Loft in Belltown,7790,Host_7790,Downtown,47.79213,-122.25202,Shared room,476,6,122,2023-10-04,,400
+1018,Cozy Studio in Capitol Hill,7904,Host_7904,Capitol Hill,47.61237,-122.2601,Private room,171,2,35,2023-03-10,4.25,354
+1012,Cozy Studio in Belltown,7433,Host_7433,  fremont ,47.79065,-122.34569,Private room,381,2,151,2023-08-26,2.89,260
+1009,Cozy House in Wallingford,6685,Host_6685,  ballard ,47.45923,-122.29258,Shared room,378,1,61,2023-04-23,1.32,194
+1031,Cozy House in Belltown,6267,Host_6267,  queen anne ,47.46029,-122.2623,Private room,259,3,184,2023/25/10,0.99,400
+1081,Cozy House in Ballard,7062,Host_7062,Queen Anne,47.59756,-122.23591,Shared room,80,4,37,2023-09-06,2.54,63
+1051,Cozy House in Fremont,5034,Host_5034,Ballard,47.46998,-122.33772,Private room,119,5,141,2023-03-20,2.18,325
+1139,Cozy Studio in Belltown,6306,Host_6306,Ballard,47.43264,-122.20515,Entire home/apt,275,4,52,2023-10-24,,274
+1125,Cozy House in Ballard,7625,Host_7625,Fremont,47.48357,-122.32902,Shared room,$488.00,3,38,2023-05-03,0.23,216
+1146,Cozy Studio in Capitol Hill,8748,Host_8748,Downtown,47.75465,-122.26239,Private room,474,5,133,2023-02-08,,310
+1145,Cozy Apartment in Wallingford,9413,,  belltown ,47.42031,-122.20627,Entire home/apt,114,6,197,2023-04-12,0.16,56
+1075,Cozy House in Downtown,6076,Host_6076,Queen Anne,47.52215,-122.26457,Private room,161,6,100,2023-10-07,3.71,236
+1137,Cozy House in Downtown,8302,Host_8302,Ballard,47.50248,-122.37731,Entire home/apt,307,5,144,2023-06-09,3.64,353
+1055,Cozy Studio in Ballard,8943,Host_8943,Queen Anne,47.7985,-122.24733,Shared room,266,5,125,2023-07-28,2.31,41
+1126,Cozy Loft in Ballard,7729,Host_7729,Fremont,47.66846,-122.20864,Entire home/apt,527,1,103,2023-03-06,1.19,60
+1084,,7568,Host_7568,Ballard,47.69767,-122.34521,Private room,240,3,94,2023-06-22,1.88,362
+1057,,6021,Host_6021,Ballard,47.62332,-122.33074,Entire home/apt,480,5,99,2023-10-05,4.93,40
+1042,Cozy House in Ballard,5241,Host_5241,Downtown,47.55903,-122.31287,Entire home/apt,547,3,117,2023-05-20,,234
+1067,Cozy Loft in Fremont,9911,Host_9911,  capitol hill ,47.77425,-122.29212,Shared room,298,6,171,2023-07-14,4.03,400
+1117,Cozy Loft in Queen Anne,6757,Host_6757,  capitol hill ,47.47636,-122.29313,Private room,122,4,61,2023-04-25,1.93,364
+1026,Cozy Apartment in Fremont,5189,Host_5189,Ballard,47.58812,-122.25119,Entire home/apt,$570.00,6,117,2023-10-08,3.24,58
+1136,Cozy Loft in Capitol Hill,7038,Host_7038,Queen Anne,47.56791,-122.24374,Private room,-150,1,152,2023-03-25,1.29,101
+1078,Cozy House in Fremont,9859,Host_9859,Wallingford,470.5,-122.23776,Private room,355,5,8,2023-04-23,2.32,189
+1149,Cozy House in Capitol Hill,6998,Host_6998,Ballard,47.57539,-122.2323,Shared room,345,5,178,2023-06-04,0.99,317
+1036,Cozy Studio in Ballard,5646,Host_5646,Queen Anne,47.4881,-122.38123,Shared room,40,3,178,2023-05-03,4.74,236
+1076,Cozy Apartment in Wallingford,9887,Host_9887,Capitol Hill,47.59425,-122.28533,Entire home/apt,387,6,72,2023-04-23,2.32,308
+1022,,7047,,Fremont,47.43234,-122.25708,Private room,484,4,74,2023-06-12,0.83,80
+1133,Cozy House in Ballard,6981,Host_6981,Belltown,47.68356,-122.28926,Entire home/apt,289,4,22,2023-07-08,3.3,228
+1141,Cozy Loft in Wallingford,7675,Host_7675,  capitol hill ,47.65116,-122.38883,Entire home/apt,440,2,103,2023-06-09,3.37,43
+1011,Cozy Loft in Fremont,7391,Host_7391,  capitol hill ,47.50671,-122.23443,Entire home/apt,404,6,94,2023-09-23,0.26,19
+1079,Cozy Apartment in Belltown,5379,Host_5379,  fremont ,47.47037,-122.23587,Shared room,$217.00,1,142,2023-05-20,0.79,121
+1068,Cozy Loft in Fremont,8342,Host_8342,Wallingford,47.71414,-122.26321,Shared room,510,2,129,2023-09-02,0.12,312
+1123,Cozy Studio in Belltown,8314,Host_8314,Belltown,47.77201,-122.20829,Shared room,90,4,39,2023-01-11,3.61,16
+1027,,7734,Host_7734,Wallingford,47.79337,-122.34983,Shared room,78,5,112,2023-08-17,3.5,214
+1086,Cozy Apartment in Capitol Hill,7695,,Queen Anne,47.52322,-122.32455,Private room,597,4,68,2023-03-26,3.2,306
+1127,Cozy Loft in Ballard,6597,Host_6597,Ballard,47.54346,-122.26465,Private room,73,5,13,2023-08-31,,103
+1041,Cozy House in Fremont,7061,Host_7061,Capitol Hill,47.77621,-122.26858,Entire home/apt,230 USD,3,153,2023-05-01,0.19,277
+1004,Cozy Apartment in Fremont,9426,,  capitol hill ,47.42596,-122.23221,Entire home/apt,233,3,111,2023-05-05,2.71,1
+1032,Cozy Studio in Capitol Hill,6528,Host_6528,Downtown,47.60328,-122.38836,Entire home/apt,97,3,193,2023-05-07,4.55,208
+1060,Cozy House in Ballard,8843,Host_8843,Fremont,47.51155,-122.39039,Entire home/apt,272 USD,5,160,2023-02-01,4.61,164
+1058,Cozy Loft in Fremont,8461,Host_8461,Downtown,47.75305,-122.30707,Private room,441,6,76,2023-08-27,4.21,33
+1066,Cozy Apartment in Downtown,5995,Host_5995,Fremont,47.74037,-122.29979,Shared room,$412.00,9999,137,2023-10-22,1.74,341
+1016,Cozy Studio in Ballard,9117,Host_9117,Capitol Hill,47.65374,-122.36112,Private room,256,5,30,2023-03-04,4.12,225
+1124,Cozy Apartment in Ballard,8157,Host_8157,Queen Anne,47.42817,-122.23057,Entire home/apt,485,2,71,2023/25/10,3.33,128
+1010,Cozy Loft in Ballard,5769,Host_5769,Downtown,47.7991,-122.33467,Shared room,Free,4,93,2023-04-01,3.75,118
+1108,Cozy Apartment in Capitol Hill,9493,Host_9493,Queen Anne,47.7534,-122.35,Private room,138,1,59,2023-05-23,2.32,311
+1104,Cozy House in Fremont,7690,Host_7690,Queen Anne,47.41744,-122.2863,Private room,102,2,71,2023-08-21,2.41,110
+1000,Cozy Apartment in Capitol Hill,5860,Host_5860,Fremont,47.46732,-122.26559,Entire home/apt,213,2,149,2023-04-10,1.74,35
+1114,Cozy Loft in Belltown,7790,Host_7790,Downtown,47.79213,-122.25202,Shared room,476,6,122,2023-10-04,,400
+1064,Cozy House in Belltown,9297,Host_9297,Belltown,47.5618,-122.39694,Private room,$454.00,6,4,2023-10-27,2.06,116
+1044,Cozy Studio in Wallingford,7824,Host_7824,Fremont,47.73508,-122.39046,ENTIRE HOME/APT,448,5,18,2023-06-13,2.87,153
+1082,Cozy Studio in Belltown,8884,Host_8884,Queen Anne,47.47153,-122.2697,Entire home/apt,541,1,162,2023-01-15,2.15,129
+1028,Cozy Studio in Fremont,8005,Host_8005,  wallingford ,47.55953,-122.36313,Entire home/apt,$165.00,2,93,2023-03-23,2.76,127
+1040,Cozy Apartment in Fremont,7363,Host_7363,Capitol Hill,47.43847,-122.29666,Private room,-150,1,69,2023-05-27,3.1,245
+1144,Cozy House in Capitol Hill,9744,Host_9744,Fremont,47.55871,-122.25883,Shared room,268 USD,5,178,2023-07-23,4.49,329
+1025,Cozy Apartment in Downtown,6806,Host_6806,Queen Anne,47.72126,-122.3133,Entire home/apt,130,2,133,2023-08-07,3.63,119
+1023,Cozy Apartment in Wallingford,7747,Host_7747,Fremont,47.54786,-122.39179,Private room,221,4,3,2023-08-15,1.22,201
+1111,Cozy Loft in Ballard,5206,,Downtown,47.5323,-122.28763,Private room,$444.00,2,164,2023-02-11,2.06,35
+1039,Cozy Studio in Wallingford,5600,Host_5600,Belltown,47.53947,-122.27235,Shared room,229,4,132,2023-02-09,2.58,200
+1085,Cozy Studio in Downtown,7027,Host_7027,Wallingford,47.68838,-122.35708,Shared room,500,5,48,2023-07-27,2.94,192
+1101,Cozy House in Ballard,7731,Host_7731,Queen Anne,47.59968,-122.20648,ENTIRE HOME/APT,278,4,59,2023/25/10,1.11,309
+1143,,5709,Host_5709,Belltown,47.42838,-122.29082,Private room,246 USD,3,38,2023/25/10,1.54,16
+1132,Cozy Apartment in Capitol Hill,6363,Host_6363,Queen Anne,47.45465,-122.27951,Private room,193,1,96,2023-05-12,0.97,130
+1047,Cozy Apartment in Ballard,6478,Host_6478,Fremont,47.48363,-122.37597,Entire home/apt,97,2,139,2023-03-12,3.57,97
+1115,Cozy Loft in Ballard,5563,Host_5563,Fremont,47.43014,-122.35235,Private room,$62.00,2,77,2023-01-27,,243
+1061,Cozy Loft in Capitol Hill,6500,Host_6500,Wallingford,47.68014,-122.21017,Private room,344,1,133,2023-04-16,4.36,152
+1073,Cozy Studio in Capitol Hill,5337,Host_5337,Capitol Hill,47.78947,-122.27272,Entire home/apt,412,1,64,2023-08-03,1.8,97
+1033,Cozy House in Belltown,8202,Host_8202,Ballard,47.67833,-122.21696,PRIVATE ROOM,515,3,78,2023-05-22,2.96,13
+1105,Cozy House in Capitol Hill,8840,Host_8840,Belltown,47.79782,-122.28482,Private room,256,6,10,2023-06-17,2.87,151
+1112,Cozy House in Wallingford,6484,Host_6484,Fremont,47.62111,-122.35228,Shared room,557 USD,1,4,2023-08-29,2.84,238
+1119,Cozy Loft in Belltown,8242,Host_8242,Wallingford,47.59411,-122.32208,Shared room,124,1,88,2023-01-21,3.26,153
+1062,Cozy Apartment in Belltown,9798,Host_9798,Queen Anne,470.5,-122.22266,Entire home/apt,565,4,177,2023-08-04,2.64,75
+1094,Cozy Loft in Fremont,5200,Host_5200,Queen Anne,47.76244,-122.34786,Entire home/apt,290,2,161,2023-02-12,4.98,10
+1097,Cozy House in Wallingford,9598,Host_9598,Capitol Hill,47.65804,-122.33033,Shared room,$413.00,3,0,2023-08-25,0.43,186
+1053,Cozy Loft in Downtown,6955,Host_6955,Capitol Hill,47.60665,-122.36493,Private room,242 USD,9999,37,2023-02-02,4.68,127
+1005,Cozy Loft in Capitol Hill,8444,Host_8444,Fremont,47.50157,-122.22792,Entire home/apt,556,9999,3,2023-03-17,4.48,302
+1110,Cozy House in Queen Anne,9488,Host_9488,Wallingford,47.78123,-122.22658,ENTIRE HOME/APT,424,4,34,2023-05-10,2.26,249
+1118,Cozy Loft in Downtown,6678,Host_6678,Capitol Hill,47.50739,-122.30069,Private room,184,1,131,2023-02-05,1.43,200
+1049,Cozy Studio in Downtown,5775,Host_5775,Fremont,47.67831,-122.38164,Shared room,212,3,0,2023-04-29,,292
+1035,Cozy Studio in Downtown,8890,Host_8890,Wallingford,47.53038,-122.35204,Shared room,400,1,25,2023-09-06,2.36,39
+1080,Cozy Studio in Belltown,5492,Host_5492,Ballard,47.40723,-122.27481,Private room,579,2,151,2023-08-12,0.96,45
+1077,,8993,Host_8993,  capitol hill ,47.57937,-122.3743,Shared room,129,3,16,2023-09-07,1.2,172
+1034,,8556,Host_8556,Wallingford,47.74334,-122.31153,Private room,495,3,135,2023-09-24,2.06,8
+1046,Cozy Studio in Belltown,6363,Host_6363,Capitol Hill,47.69409,-122.36827,PRIVATE ROOM,173,5,112,2023-02-11,4.62,108
+1007,Cozy House in Ballard,7919,Host_7919,Wallingford,47.67852,-122.39223,Private room,204,1,74,2023-02-24,,10
+1043,,7041,Host_7041,Fremont,47.6071,-122.25399,Private room,408,3,67,2023-06-21,4.67,3
+1070,Cozy Apartment in Wallingford,8798,Host_8798,Fremont,47.63227,-122.21122,Shared room,Free,3,167,2023-06-30,,133
+1147,Cozy Apartment in Fremont,9779,Host_9779,Fremont,47.41105,-122.23261,Private room,$142.00,1,66,2023-05-05,1.12,302
+1091,Cozy Loft in Belltown,8561,Host_8561,Queen Anne,47.63595,-122.32292,Shared room,489,6,116,2023-07-21,0.83,148
+1083,Cozy House in Fremont,5064,Host_5064,Fremont,47.54659,-122.35866,Shared room,184,1,93,2023-07-19,4.58,309
+1142,Cozy Loft in Ballard,6282,,Queen Anne,47.47771,-122.25259,Entire home/apt,342,3,178,2023-10-22,1.1,304
+1143,,5709,Host_5709,Belltown,47.42838,-122.29082,Private room,246 USD,3,38,2023/25/10,1.54,16
+1089,Cozy Apartment in Ballard,9514,Host_9514,Wallingford,47.65453,-122.33269,Private room,$429.00,2,177,2023-10-01,0.97,281
+1008,Cozy Apartment in Fremont,5130,Host_5130,Belltown,47.68491,-122.33935,Private room,$461.00,6,189,2023-08-06,1.63,233
+1113,Cozy Loft in Ballard,5863,Host_5863,Wallingford,47.62892,-122.26403,SHARED ROOM,515,1,82,2023-01-10,0.86,147
+1013,Cozy Apartment in Belltown,6184,Host_6184,Ballard,47.56441,-122.20695,Entire home/apt,539,3,54,2023-01-26,3.84,292
+1059,Cozy Loft in Queen Anne,7613,Host_7613,Belltown,47.47548,-122.27005,Shared room,86,1,2,2023-08-01,0.71,16
+1135,Cozy Loft in Ballard,6529,Host_6529,Capitol Hill,47.5186,-122.21076,Shared room,157,2,142,2023-02-28,0.59,171
+1003,Cozy Apartment in Wallingford,5466,Host_5466,Ballard,47.56153,-122.20363,Private room,432,3,69,2023-07-24,3.14,81
+1017,Cozy House in Belltown,9843,Host_9843,  fremont ,47.67228,-122.31773,Entire home/apt,340,4,39,2023-08-22,0.64,52
+1038,Cozy House in Wallingford,7435,Host_7435,Queen Anne,47.7238,-122.21308,Shared room,387,4,43,2023-08-14,2.97,358
+1072,Cozy Studio in Belltown,6016,Host_6016,Wallingford,47.77605,-122.22656,SHARED ROOM,447,2,83,2023-07-19,4.61,167
+1138,,7237,Host_7237,Wallingford,47.64461,-122.21381,Entire home/apt,93,6,193,2023-02-25,4.29,11
+1006,Cozy Apartment in Capitol Hill,8171,Host_8171,Capitol Hill,47.49875,-122.34995,Shared room,68,4,93,2023-01-03,3.96,196
+1131,Cozy Apartment in Capitol Hill,8627,Host_8627,  queen anne ,47.73947,-122.38166,Shared room,590,2,165,2023-08-27,,290
+1100,,5804,Host_5804,Belltown,47.49207,-122.31641,Shared room,263,3,149,2023-05-14,4.5,226
+1002,Cozy House in Ballard,8092,Host_8092,Belltown,47.62324,-122.36899,Entire home/apt,209,6,197,2023-09-11,3.99,187
+1120,Cozy Apartment in Wallingford,9636,Host_9636,Ballard,47.54907,-122.34047,Entire home/apt,117 USD,5,41,2023-01-16,2.1,72
+1063,Cozy Apartment in Ballard,5161,Host_5161,Fremont,47.74253,-122.34782,Shared room,182,2,9,2023-07-19,3.0,86
+1054,Cozy Loft in Ballard,6585,Host_6585,Ballard,47.50433,-122.39657,PRIVATE ROOM,268,2,36,2023-08-01,,340
+1107,Cozy Apartment in Ballard,5502,Host_5502,Wallingford,47.51182,-122.37446,Entire home/apt,144,3,13,2023-07-14,3.9,68
+1050,,9014,Host_9014,Queen Anne,47.49142,-122.38117,Private room,188,5,89,2023-07-16,3.07,74
+1147,Cozy Apartment in Fremont,9779,Host_9779,Fremont,47.41105,-122.23261,Private room,$142.00,1,66,2023-05-05,1.12,302
+1058,Cozy Loft in Fremont,8461,Host_8461,Downtown,47.75305,-122.30707,Private room,441,6,76,2023-08-27,4.21,33
+1048,Cozy Apartment in Belltown,7556,,Ballard,47.61658,-122.33162,Entire home/apt,595,3,46,2023-03-19,0.85,214
+1088,Cozy Studio in Ballard,5391,Host_5391,Wallingford,47.60353,-122.27635,Private room,292,6,187,2023-03-07,3.35,291
+1021,Cozy Studio in Fremont,7558,Host_7558,Fremont,47.63708,-122.20609,Private room,454 USD,1,65,2023-10-14,4.01,279
+1057,,6021,Host_6021,Ballard,47.62332,-122.33074,Entire home/apt,480,5,99,2023-10-05,4.93,40
+1013,Cozy Apartment in Belltown,6184,Host_6184,Ballard,47.56441,-122.20695,Entire home/apt,539,3,54,2023-01-26,3.84,292
+1129,Cozy House in Belltown,7693,Host_7693,Ballard,47.51812,-122.30139,Shared room,134,4,178,2023-10-16,,24
+1037,Cozy Studio in Queen Anne,7888,Host_7888,Downtown,47.68446,-122.36343,Private room,426,6,172,2023-05-21,0.85,280
+1148,Cozy Loft in Fremont,5663,Host_5663,Wallingford,47.63155,-122.22663,Shared room,461,1,134,2023-02-22,0.23,11
+1001,Cozy Studio in Ballard,8772,Host_8772,Capitol Hill,47.48751,-122.33437,Entire home/apt,207,2,20,2023-07-16,0.78,284
+1052,Cozy Studio in Ballard,8152,Host_8152,Queen Anne,47.79287,-122.2041,Shared room,252,2,63,2023-04-20,3.71,145
+1130,Cozy Apartment in Downtown,9891,Host_9891,Capitol Hill,47.52902,-122.38334,Shared room,111,6,124,2023-04-22,0.61,38
+1103,Cozy Apartment in Fremont,6570,Host_6570,Capitol Hill,47.70742,-122.31531,Shared room,$321.00,2,92,2023-04-19,,54
+1099,Cozy Studio in Downtown,8645,Host_8645,Downtown,47.74567,-122.39216,SHARED ROOM,185,6,63,2023-01-26,,231
+1116,Cozy Apartment in Capitol Hill,9191,Host_9191,Capitol Hill,47.52228,-122.32445,Private room,$497.00,6,153,2023-06-29,4.74,336
+1087,Cozy Studio in Belltown,6495,Host_6495,Ballard,47.61702,-122.39221,Shared room,$586.00,6,61,2023-08-28,0.16,180
+1074,Cozy Studio in Downtown,5878,Host_5878,Ballard,47.51357,-122.23981,Private room,$47.00,1,62,2023-10-03,1.8,267
+1121,Cozy Apartment in Capitol Hill,6059,,Fremont,47.55788,-122.38,Shared room,496,4,88,2023-05-07,0.22,200
+1090,Cozy Apartment in Capitol Hill,9474,Host_9474,Belltown,47.50018,-122.26886,PRIVATE ROOM,295,4,77,2023-01-14,4.81,28
+1020,Cozy Apartment in Queen Anne,6082,Host_6082,Wallingford,47.62116,-122.37345,Entire home/apt,291,2,5,2023-09-29,,363
+1071,Cozy Apartment in Wallingford,6275,Host_6275,Queen Anne,47.54891,-122.21115,Shared room,397,1,129,2023-06-02,2.73,218
+1106,Cozy Apartment in Wallingford,6028,Host_6028,Ballard,47.58798,-122.25367,Shared room,$500.00,3,104,2023-06-22,0.42,245
+1014,Cozy House in Wallingford,9555,Host_9555,Fremont,47.41322,-122.30855,Shared room,550,1,136,2023-10-13,4.4,255
+1092,Cozy Apartment in Belltown,7278,Host_7278,Fremont,47.79156,-122.26368,Private room,-150,2,119,2023-10-16,2.13,266
+1102,Cozy Apartment in Queen Anne,7773,Host_7773,Capitol Hill,47.6288,-122.29041,SHARED ROOM,216,5,63,2023-06-17,1.03,97
